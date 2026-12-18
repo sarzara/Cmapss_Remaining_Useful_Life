@@ -1,0 +1,2 @@
+independent across seeds: 0.57
+shared engine difficulty: 0.34

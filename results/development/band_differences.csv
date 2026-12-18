@@ -1,0 +1,13 @@
+band,n_engines,pair,diff
+0,0,ridge-gb,
+0,0,ridge-dcnn,
+0,0,gb-dcnn,
+1,21,ridge-gb,0.024
+1,21,ridge-dcnn,0.013
+1,21,gb-dcnn,-0.011
+2,125,ridge-gb,-0.014
+2,125,ridge-dcnn,-0.001
+2,125,gb-dcnn,0.013
+3,342,ridge-gb,-0.026
+3,342,ridge-dcnn,-0.026
+3,342,gb-dcnn,0.0

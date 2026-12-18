@@ -1,0 +1,6 @@
+dependence (engine, cut, engine x model): [0.152, 0.506, 0.018]
+band shares assumed for test engines: [0.129, 0.131, 0.13, 0.61]
+base case: mean coverage 0.903, band-0 gap model 2 - model 1 -0.001; H2 supported per model [0.96, 0.95, 0.94], all three 0.90; H3 outcomes {'not supported': 1.0}
+stronger engine dependence (0.40, 0.30, 0.20): mean coverage 0.904, band-0 gap model 2 - model 1 -0.001; H2 supported per model [0.84, 0.85, 0.86], all three 0.69; H3 outcomes {'not supported': 0.91, 'inconclusive': 0.09}
+true coverage about 0.86 (all models): mean coverage 0.857, band-0 gap model 2 - model 1 0.001; H2 supported per model [0.0, 0.0, 0.0], all three 0.00; H3 outcomes {'not supported': 0.99, 'inconclusive': 0.01}
+one model lower in band 0-24 (gap shown): mean coverage 0.897, band-0 gap model 2 - model 1 0.184; H2 supported per model [0.29, 0.96, 0.95], all three 0.23; H3 outcomes {'supported': 0.67, 'inconclusive': 0.33}
